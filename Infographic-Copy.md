@@ -21,5 +21,5 @@ That's it!
 
 ##### Costs
 
-Tigo CTM is a semi-official [Lamassu](http://lamassu.is) dealer, and charges the standard retail price. The only fee operators pay to Tigo is 1% on the total volume.
+Tigo CTM is a semi-official [Lamassu](http://lamassu.is) dealer, and charges the standard retail price. The only fee operators pay to Tigo CTM is 1% on the total volume.
 
