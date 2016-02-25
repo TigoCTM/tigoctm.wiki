@@ -11,10 +11,10 @@ Why settle for an ATM or a BTM when you can have a future proof CTM? Each Tigo C
 ## How it works
 
 1. Buy a Tigo CTM
-2. Tigo walks you through a simplified account setup at banking, exchange, and wallet partners.
-3. Tigo creates and hosts the backend server(s) your machine requires.
-4. Tigo helps you pick a location and install your CTM.
-5. Tigo helps market your machine, so lots of customers find and use it.
+2. Tigo CTM walks you through a simplified account setup at banking, exchange, and wallet partners.
+3. Tigo CTM creates and hosts the backend server(s) your machine requires.
+4. Tigo CTM helps you pick a location and install your CTM.
+5. Tigo CTM helps market your machine, so lots of customers find and use it.
 6. You visit the machine regularly, managing the cash.
 
 That's it!
