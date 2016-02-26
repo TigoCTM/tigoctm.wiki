@@ -33,13 +33,23 @@ Founded in 2013 by Zach and Josh Harvey, Lamassu is the original and most popula
 
 ## Finances
 
+With very low costs, and a volume-based fee structure, Tigo CTM will start slow and build a recurring revenue stream over time.
+
+![2 year overview](http://i.imgur.com/IUzExVD.jpg)
+
 ### Revenue Model
 
-Tigo CTM buys machines in bulk and sells at the retail price, which leaves a very thin margin of ~10%. This only partially compensates for setup costs, which are estimated to be 25% of the retail price. More data will help narrow down the costs.
+Tigo CTM buys machines in bulk and sells at the retail price, which leaves a very thin margin of roughly 10%. This only partially compensates for setup and labor costs, which are estimated to be 25% of the retail price. More data will help narrow down the costs.
 
 The primary revenue stream is an ongoing 1% fee on volume. The average fee revenue per machine per month is expected to be $250, or 3.8% of the total retail price. After costs, Tigo expects to recoup setup costs after an average of 5 months.
 
-For the MVP launch year of 2016, Tigo CTM is expected to spend $61,433 in total. 98.5% of which will go toward inventory, in two batch purchases of 5 machines each.  Due to special inventory arrangements and economies of scale, inventory management and IT costs are expected to be minor.
+By the end of 2016, 7 CTMs are expected to be in the field, yielding ~$1000/mo profit. Project to the end of 2017, with 26 machines in the field, the monthly profit is expected to be $5000.
+
+![2 year overview](http://i.imgur.com/s1l6Mn7.jpg)
+
+For the MVP launch year of 2016, Tigo CTM is expected to spend $61,433 in total. 98.5% of which will go toward inventory, in two batch purchases of 5 machines each.  Due to special inventory arrangements and economies of scale, inventory management and IT costs are expected to be minor. Inventory purchases and sales revenue are orders of magnitude larger than any other costs or revenues.
+
+![Monthly detail with inventory](http://i.imgur.com/Hr7HwNR.jpg)
 
 ### Capitalization
 
