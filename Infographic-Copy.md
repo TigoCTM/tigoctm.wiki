@@ -1,4 +1,4 @@
-__The fastest and easiest way to own a Cryptocurrency Tellar Machine__
+__The fastest and easiest way to own a Cryptocurrency Teller Machine__
 
  + Own a no-hassle cash business
  + Make up to $3000 per month with no work
